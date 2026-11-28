@@ -1,0 +1,55 @@
+{
+ "rf_group": {
+  "area": 0.2167,
+  "compactness": 0.0359,
+  "concave points": 0.1957,
+  "concavity": 0.0701,
+  "fractal dimension": 0.0161,
+  "perimeter": 0.2079,
+  "radius": 0.1701,
+  "smoothness": 0.0262,
+  "symmetry": 0.0253,
+  "texture": 0.036
+ },
+ "rf_size": 0.595,
+ "rf_concave": 0.266,
+ "rf_top10": {
+  "worst perimeter": 0.1445,
+  "worst area": 0.1376,
+  "mean concave points": 0.0959,
+  "worst concave points": 0.095,
+  "worst radius": 0.0838,
+  "mean radius": 0.0683,
+  "mean perimeter": 0.0552,
+  "mean area": 0.0506,
+  "mean concavity": 0.0371,
+  "area error": 0.0285
+ },
+ "heart_top10": {
+  "cat__thal_2.0": -0.4608,
+  "num__thalach": -0.3116,
+  "cat__cp_2.0": -0.2463,
+  "cat__slope_1.0": 0.2341,
+  "num__oldpeak": 0.3673,
+  "bin__exang": 0.3846,
+  "bin__sex": 0.3933,
+  "cat__thal_3.0": 0.4416,
+  "cat__cp_0.0": 0.4676,
+  "num__ca": 0.5643
+ },
+ "bc_top12": {
+  "worst texture": 0.7444,
+  "radius error": 0.6202,
+  "worst radius": 0.587,
+  "worst symmetry": 0.5652,
+  "mean concave points": 0.5406,
+  "worst area": 0.5374,
+  "worst perimeter": 0.5309,
+  "worst concave points": 0.4997,
+  "mean texture": 0.4932,
+  "worst concavity": 0.4616,
+  "perimeter error": 0.4585,
+  "area error": 0.4493
+ },
+ "calib": {}
+}

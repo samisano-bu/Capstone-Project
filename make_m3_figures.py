@@ -90,7 +90,7 @@ Zh_s = StandardScaler().fit_transform(Xh)
 ph = PCA(2).fit(Zh_s); Zh = ph.transform(Zh_s)
 log["bc_pc_var"] = pb.explained_variance_ratio_.round(3).tolist()
 log["heart_pc_var"] = ph.explained_variance_ratio_.round(3).tolist()
-fig, ax = plt.subplots(2, 2, figsize=(6.5, 4.5))
+fig, ax = plt.subplots(2, 2, figsize=(6.5, 3.85))
 a = ax[0, 0]
 a.scatter(Zb[y_mal == 0, 0], Zb[y_mal == 0, 1], s=7, alpha=0.6, c=BLUE, label="Benign (n=357)")
 a.scatter(Zb[y_mal == 1, 0], Zb[y_mal == 1, 1], s=7, alpha=0.6, c=RED, label="Malignant (n=212)")
@@ -122,7 +122,7 @@ fig.tight_layout(h_pad=1.2, w_pad=1.0)
 save(fig, "fig2_geometry_balance.png")
 
 # ---------------------------------------------------------------- Figure 3 (registry, from printed outputs)
-fig = plt.figure(figsize=(6.5, 4.3))
+fig = plt.figure(figsize=(6.5, 3.8))
 gs = fig.add_gridspec(2, 1, height_ratios=[0.9, 1.6], hspace=0.35)
 a = fig.add_axes([0.0, 0.66, 1.0, 0.30]); a.axis("off"); a.set_xlim(0, 1); a.set_ylim(0, 1)
 a.text(0.0, 1.05, "(a) Registry cohort construction", fontsize=9.5, ha="left", va="bottom")
@@ -188,7 +188,7 @@ for k, g in modelsA.items():
                             params={kk: (float(v) if isinstance(v, (float, np.floating)) else v) for kk, v in g.best_params_.items()})
 
 # ---------------------------------------------------------------- Figure 4 (modeling diagnostics)
-fig, ax = plt.subplots(2, 2, figsize=(6.5, 5.0))
+fig, ax = plt.subplots(2, 2, figsize=(6.5, 4.2))
 a = ax[0, 0]
 depths = range(1, 16); trn, tst = [], []
 for d in depths:
@@ -322,7 +322,7 @@ fig.tight_layout(w_pad=1.2)
 save(fig, "fig6_registry_results.png")
 
 # ---------------------------------------------------------------- Figure 7 (unsupervised)
-fig, ax = plt.subplots(1, 2, figsize=(6.5, 2.85))
+fig, ax = plt.subplots(1, 2, figsize=(6.5, 2.5))
 a = ax[0]
 km = KMeans(2, random_state=RS, n_init=20).fit(Zb_s)
 lab = km.labels_
